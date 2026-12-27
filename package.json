@@ -1,0 +1,34 @@
+{
+  "name": "media-viewer",
+  "version": "1.10.0",
+  "description": "Offline folder viewer for images and videos",
+  "main": "main.js",
+  "scripts": {
+    "start": "node start.js",
+    "build": "electron-builder --win portable",
+    "build:linux": "electron-builder --linux AppImage",
+    "bump:patch": "npm version patch --no-git-tag-version",
+    "bump:minor": "npm version minor --no-git-tag-version",
+    "bump:major": "npm version major --no-git-tag-version",
+    "debug": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "local.media.viewer",
+    "productName": "Media Viewer",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html"
+    ],
+    "artifactName": "MediaViewer-${version}.${ext}",
+    "linux": {
+      "executableArgs": [
+        "--log-level=3"
+      ]
+    }
+  }
+}
