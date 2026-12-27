@@ -2,6 +2,7 @@
 chatgpp make me a gallery app ahh
 
 fr made this cuz i got bored and dont feel like using immich or jellyfin with help from claude
+
 TO BUILD:
 1. Install Node.js (https://nodejs.org) once.
 2. Open a terminal in this folder and run:   npm install
